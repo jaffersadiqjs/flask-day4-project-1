@@ -1,0 +1,4 @@
+.error { border: 2px solid red; }
+.error-message { color: red; font-size: 12px; }
+.flash.success { color: green; font-weight: bold; }
+.form-control { padding: 5px; width: 250px; }
